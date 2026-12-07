@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "degraded",
-  "lastAttemptAt": "2026-12-06T03:55:21.445Z",
+  "lastAttemptAt": "2026-12-07T04:15:42.676Z",
   "lastSuccessAt": "2026-11-30T04:13:50.134Z",
   "ftCheckedAt": "2026-11-30T04:13:50.134Z",
   "base": {
@@ -9,8 +9,8 @@
     "effectiveFrom": "2026-09",
     "acceptedHash": "35a1094fe3bb5ace80172cd5b017bc1f2f7e68fbbba352e601ee6fe02789f949",
     "reviewRequired": true,
-    "lastCheckedAt": "2026-12-06T03:55:21.445Z",
-    "observedHash": "ec4bb10c33f4067dac2a423dad66a81b715ef8a70474c69cc6735f2a38fd46b6"
+    "lastCheckedAt": "2026-12-07T04:15:42.676Z",
+    "observedHash": "b1ef24ff399a9d473b71d447f6d50a9492ad0c0c73756be9124f2ebc87f0ee32"
   },
   "ftRecords": [
     {
